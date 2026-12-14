@@ -68,7 +68,7 @@ When the layout changes, the pad sends numpad `+`, `-` or `*` so host software c
 1. Install the [Arduino IDE](https://www.arduino.cc/en/software).
 2. Install the **HID-Project** library by NicoHood (Sketch → Include Library → Manage Libraries).
 3. Open `encoder_media.ino`.
-4. Select your board: **Tools → Board → [FILL IN: Arduino Leonardo / SparkFun Pro Micro]**, and choose the correct port.
+4. Select your board: **Tools → Board → Arduino Leonardo**, and choose the correct port.
 5. Upload the sketch. The pad works as soon as it's plugged in.
 
 To change what a key does, edit the `layout1()`, `layout2()` or `layout3()` functions.
